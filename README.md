@@ -29,9 +29,9 @@
 
 ### 🚀 Мои проекты
 
-*   **Игры на Python (PyGame)** — [(https://github.com/F1exiFix/MagicSwordWars)]  
+*   **Игры на Python (PyGame)** — [MagiCSwordWar](https://github.com/FlexiFix/MagiCSwordWar)
     Небольшие 2D-игры, в которых закрепляю навыки ООП, событийно-ориентированного программирования и игровой логики.
-*   **Backend-проекты** — [(https://github.com/F1exiFix/School_21_Python)]  
+*   **Backend-проекты** — [School_21_Python](https://github.com/FlexiFix/School_21_Python)
     Учебные и личные проекты с использованием SQL, PostgreSQL, Git и Linux. *(Замените на реальные названия ваших репозиториев)*
 
 ---
