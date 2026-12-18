@@ -38,7 +38,7 @@
 
 ### 📫 Связаться со мной
 
-- [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/FlexiFix) [@FlexiFix](https://t.me/FlexiFix) 
+- [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/FlexiFix) [@F1exiFix](https://t.me/F1exiFix) 
 - [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edurymanov718@gmail.com) edurymanov718@gmail.com 
 
 ---
