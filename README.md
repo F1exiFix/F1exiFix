@@ -38,8 +38,8 @@
 
 ### 📫 Связаться со мной
 
-- Telegram: [@FlexiFix](https://t.me/FlexiFix) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/FlexiFix)
-- Email: edurymanov718@gmail.com [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edurymanov718@gmail.com)
+- [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/FlexiFix) [@FlexiFix](https://t.me/FlexiFix) 
+- [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edurymanov718@gmail.com) edurymanov718@gmail.com 
 
 ---
 
