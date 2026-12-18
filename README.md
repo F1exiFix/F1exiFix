@@ -1,16 +1,42 @@
-## Hi there 👋
+# Привет! Я Егор 👋
 
-<!--
-**F1exiFix/F1exiFix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Backend Developer (Junior)**
 
-Here are some ideas to get you started:
+Быстро обучаемый разработчик с практическим опытом создания backend-решений. 
+Работаю с базами данных, Git и Linux. Увлекаюсь разработкой небольших игр на Python (PyGame).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Технологии и инструменты
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PyGame](https://img.shields.io/badge/PyGame-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+---
+
+### 🚀 Мои проекты
+
+*   **Игры на Python (PyGame)** — [ссылка на репозиторий/проект]  
+    Небольшие 2D-игры, в которых закрепляю навыки ООП, событийно-ориентированного программирования и игровой логики.
+*   **Backend-проекты** — [ссылка на репозиторий]  
+    Учебные и личные проекты с использованием SQL, PostgreSQL, Git и Linux. *(Замените на реальные названия ваших репозиториев)*
+
+---
+
+### 📫 Связаться со мной
+
+- Telegram: [@FlexiFix](https://t.me/FlexiFix)
+- Email: edurymanov718@gmail.com
+
+---
+
+### 📊 GitHub статистика
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=F1exiFix&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=F1exiFix&layout=compact&theme=dark)
