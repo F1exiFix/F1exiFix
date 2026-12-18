@@ -45,5 +45,7 @@
 
 ### 📊 GitHub статистика
 
+
+![Profile Views](https://komarev.com/ghpvc/?username=F1exiFix&color=blue)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=F1exiFix&layout=compact&theme=dark)
 
